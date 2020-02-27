@@ -1,3 +1,4 @@
+# Get Next Line
 ## Chapter 1. 목표
 
 유용한 함수를 배울 수 있다. 정적(static) 변수에 대해 배울 수 있다.
