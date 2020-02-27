@@ -5,20 +5,20 @@
 - [x] ft_memcpy
 - [x] ft_memccpy
 - [x] ft_memmove
-- [ ] ft_memchr // 테스트 케이스 추가 필요.
-- [ ] ft_memcmp
+- [ ] ft_memchr
+- [x] ft_memcmp
 - [x] ft_strlen
-- [x] ft_strlcpy
+- [ ] ft_strlcpy
 - [x] ft_strlcat
-- [ ] ft_strchr
+- [x] ft_strchr
 - [ ] ft_strrchr
 - [ ] ft_strnstr
 - [ ] ft_strncmp
-- [x] ft_atoi
+- [ ] ft_atoi
 - [x] ft_isalpha
 - [x] ft_isdigit
 - [x] ft_isalnum
-- [x] ft_isascii
+- [ ] ft_isascii
 - [x] ft_isprint
 - [x] ft_toupper
 - [x] ft_tolower
