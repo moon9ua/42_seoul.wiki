@@ -5,7 +5,7 @@
 - [x] ft_memcpy
 - [x] ft_memccpy
 - [x] ft_memmove
-- [ ] ft_memchr
+- [ ] ft_memchr // 테스트 케이스 추가 필요.
 - [ ] ft_memcmp
 - [x] ft_strlen
 - [x] ft_strlcpy
@@ -34,7 +34,7 @@
 - [x] ft_strtrim
 - [x] ft_split
 - [x] ft_itoa
-- [ ] ft_strmapi
+- [ ] ft_strmapi // 함수포인터 공부하고 다시 돌아오기.
 - [x] ft_putchar_fd
 - [x] ft_putstr_fd
 - [x] ft_putendl_fd
@@ -48,7 +48,7 @@
 * [x] ft_lstadd_front
 * [x] ft_lstsize
 * [x] ft_lstlast
-* [x] ft_lstadd_back
+* [x] ft_lstadd_back // 여기까지가 함수포인터 전. 헷갈려서 curr를 코드에 넣어놨는데 익숙해지면 지워보자. 
 * [ ] ft_lstdelone
 * [ ] ft_lstclear
 * [ ] ft_lstiter
