@@ -1,44 +1,67 @@
 ## Part 1
 
-- [ ] ft_memset
-- [ ] ft_bzero
-- [ ] ft_memcpy
-- [ ] ft_memccpy
-- [ ] ft_memmove
+- [x] ft_memset
+
+- [x] ft_bzero
+
+- [x] ft_memcpy
+
+- [x] ft_memccpy
+
+- [x] ft_memmove
+
 - [ ] ft_memchr
+
 - [ ] ft_memcmp
-- [ ] ft_strlen
-- [ ] ft_strlcpy
-- [ ] ft_strlcat
+
+- [x] ft_strlen
+
+- [x] ft_strlcpy
+
+- [x] ft_strlcat
+
 - [ ] ft_strchr
+
 - [ ] ft_strrchr
+
 - [ ] ft_strnstr
+
 - [ ] ft_strncmp
-- [ ] ft_atoi
-- [ ] ft_isalpha
-- [ ] ft_isdigit
-- [ ] ft_isalnum
-- [ ] ft_isascii
-- [ ] ft_isprint
-- [ ] ft_toupper
-- [ ] ft_tolower
-- [ ] ft_calloc
-- [ ] ft_strdup
+
+- [x] ft_atoi
+
+- [x] ft_isalpha
+
+- [x] ft_isdigit
+
+- [x] ft_isalnum
+
+- [x] ft_isascii
+
+- [x] ft_isprint
+
+- [x] ft_toupper
+
+- [x] ft_tolower
+
+- [x] ft_calloc
+
+- [x] ft_strdup
 
   
 
 ## Part 2
 
-- [ ] ft_substr
-- [ ] ft_strjoin
-- [ ] ft_strtrim
-- [ ] ft_split
-- [ ] ft_itoa
+- [x] ft_substr
+- [x] ft_strjoin
+- [x] ft_strtrim
+- [x] ft_split
+- [x] ft_itoa
 - [ ] ft_strmapi
-- [ ] ft_putchar_fd
-- [ ] ft_putstr_fd
-- [ ] ft_putendl_fd
-- [ ] ft_putnbr_fd
+- [x] ft_putchar_fd
+- [x] ft_putstr_fd
+- [x] ft_putendl_fd
+- [x] ft_putnbr_fd
 
 
 
