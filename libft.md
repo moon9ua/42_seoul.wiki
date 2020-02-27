@@ -51,5 +51,6 @@
 * [x] ft_lstadd_back // 여기까지가 함수포인터 전. 헷갈려서 curr를 코드에 넣어놨는데 익숙해지면 지워보자.
 * [x] ft_lstdelone
 * [x] ft_lstclear
-* [ ] ft_lstiter
+* [x] ft_lstiter
 * [ ] ft_lstmap
+// 보너스는 그냥 맞을 생각을 말아야겠다. 연결리스트와 함수포인터가 너무 낯설다..!!!
