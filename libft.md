@@ -52,5 +52,7 @@
 * [x] ft_lstdelone
 * [x] ft_lstclear
 * [x] ft_lstiter
-* [ ] ft_lstmap<br>
+* [ ] ft_lstmap
+
+
 // 보너스는 그냥 맞을 생각을 말아야겠다. 연결리스트와 함수포인터가 너무 낯설다..!!!
