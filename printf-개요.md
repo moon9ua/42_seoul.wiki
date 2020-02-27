@@ -1,5 +1,7 @@
 # printf
 
+이 프로젝트는 꽤 명확하다. printf를 구현하는 것이다.<br>(Summary: This project is pretty straight forward. You will recode printf. Hopefully you will be able to reuse it in future project without the fear of being flagged as a cheater. You will mainly learn how to use variadic arguments.)
+
 ## Chapter 1. Introduction
 
 printf 함수의 다기능성은 우리에게 프로그래밍의 좋은 연습거리이다. 이 프로젝트는 꽤 어렵다. C의 다양한 기능들을 발견할 수 있을 것이다. ft_printf를 성공할 열쇠는 체계적이고 확장성 있는 코드이다.
@@ -32,7 +34,7 @@ printf 함수의 다기능성은 우리에게 프로그래밍의 좋은 연습�
 * 다음 변환을 관리한다: cspdiuxX%
 * 다음 플래그의 모든 조합을 관리한다: '-0.'과 모든 변환의 최소 필드 폭.<br>(’-0.\*’ and minimum field width with all conversions.)
 * 실제 printf와 비교될 것이다.
-* :loudspeaker: ​man 3 printf / man 3 stdarg
+* :loudspeaker: man 3 printf / man 3 stdarg
 
 ## Chapter 4. Bonus part
 
