@@ -48,8 +48,8 @@
 * [x] ft_lstadd_front
 * [x] ft_lstsize
 * [x] ft_lstlast
-* [x] ft_lstadd_back // 여기까지가 함수포인터 전. 헷갈려서 curr를 코드에 넣어놨는데 익숙해지면 지워보자. 
-* [ ] ft_lstdelone
-* [ ] ft_lstclear
+* [x] ft_lstadd_back // 여기까지가 함수포인터 전. 헷갈려서 curr를 코드에 넣어놨는데 익숙해지면 지워보자.
+* [x] ft_lstdelone
+* [x] ft_lstclear
 * [ ] ft_lstiter
 * [ ] ft_lstmap
