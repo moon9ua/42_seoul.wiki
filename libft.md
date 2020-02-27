@@ -8,12 +8,12 @@
 - [ ] ft_memchr // 수정 필요
 - [x] ft_memcmp
 - [x] ft_strlen
-- [ ] ft_strlcpy // 수정 필요
+- [ ] ft_strlcpy
 - [x] ft_strlcat
 - [x] ft_strchr // 수정 필요
 - [ ] ft_strrchr // 수정 필요
 - [ ] ft_strnstr // 수정 필요
-- [ ] ft_strncmp // 수정 필요
+- [ ] ft_strncmp
 - [ ] ft_atoi
 - [x] ft_isalpha
 - [x] ft_isdigit
