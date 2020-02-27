@@ -10,11 +10,11 @@
 - [x] ft_strlen
 - [ ] ft_strlcpy
 - [x] ft_strlcat
-- [x] ft_strchr // 수정 필요
+- [ ] ft_strchr // 수정 필요
 - [ ] ft_strrchr // 수정 필요
 - [ ] ft_strnstr // 수정 필요
-- [ ] ft_strncmp
-- [ ] ft_atoi
+- [x] ft_strncmp
+- [x] ft_atoi
 - [x] ft_isalpha
 - [x] ft_isdigit
 - [x] ft_isalnum
@@ -34,7 +34,7 @@
 - [x] ft_strtrim
 - [x] ft_split
 - [x] ft_itoa
-- [ ] ft_strmapi // 함수포인터 공부하고 다시 돌아오기.
+- [x] ft_strmapi // 함수포인터 공부하고 다시 보기
 - [x] ft_putchar_fd
 - [x] ft_putstr_fd
 - [x] ft_putendl_fd
@@ -44,11 +44,11 @@
 
 ## Bonus Part
 
-* [x] ft_lstnew // 수정 필요.
+* [ ] ft_lstnew // 수정 필요.
 * [x] ft_lstadd_front
-* [x] ft_lstsize // 수정 필요
-* [x] ft_lstlast // 수정 필요
-* [x] ft_lstadd_back // 수정 필요
+* [ ] ft_lstsize // 수정 필요
+* [ ] ft_lstlast // 수정 필요
+* [ ] ft_lstadd_back // 수정 필요
 * [x] ft_lstdelone
 * [x] ft_lstclear
 * [x] ft_lstiter
