@@ -15,6 +15,15 @@
 
 ## Chapter 3. 필수 part - Get_next_line
 
+| 함수명        | get_next_line                                                |
+| ------------- | ------------------------------------------------------------ |
+| 프로토타입    | int get_next_line(int fd, char **line);                      |
+| Turn in files | get_next_line.c, get_next_line_utils.c, get_next_line.h      |
+| 매개변수      | \#1. file descriptor for reading<br>#2. The value of what has been read |
+| 반환값        | 1 : A line has been read<br>0 : EOF has been reached<br>-1 : An error happened |
+| 허용 함수     | read, malloc, free                                           |
+| 설명          | Write a function which returns a line read from a file descriptor,<br>without the newline. |
+
 * 루프에서 get_next_line 함수를 사용하면, 파일 디스크립터의 텍스트를 EOF 전까지 한 줄씩 읽을 것이다.
 * 함수가 잘 작동하는지 확인: 파일을 읽을 때, 표준 입력을 읽을 때.
 * libft는 이 프로젝트에서 허용되지 않는다. 대신 get_next_line_utils.c 파일을 추가해야 한다. 이 파일은 get_next_line을 위해 필요한 함수들을 포함한다.
