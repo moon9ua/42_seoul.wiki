@@ -15,7 +15,6 @@
 - [ ] ft_strnstr
 - [ ] ft_strncmp
 - [ ] ft_atoi
-
 - [ ] ft_isalpha
 - [ ] ft_isdigit
 - [ ] ft_isalnum
