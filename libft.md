@@ -14,11 +14,11 @@
 - [ ] ft_strrchr // 수정 필요
 - [ ] ft_strnstr // 수정 필요
 - [ ] ft_strncmp // 수정 필요
-- [ ] ft_atoi // 수정 필요
+- [ ] ft_atoi
 - [x] ft_isalpha
 - [x] ft_isdigit
 - [x] ft_isalnum
-- [ ] ft_isascii // 수정 필요
+- [x] ft_isascii
 - [x] ft_isprint
 - [x] ft_toupper
 - [x] ft_tolower
@@ -31,14 +31,14 @@
 
 - [x] ft_substr
 - [x] ft_strjoin
-- [x] ft_strtrim // 수정 필요
+- [x] ft_strtrim
 - [x] ft_split
-- [x] ft_itoa // 수정 필요
+- [x] ft_itoa
 - [ ] ft_strmapi // 함수포인터 공부하고 다시 돌아오기.
 - [x] ft_putchar_fd
 - [x] ft_putstr_fd
 - [x] ft_putendl_fd
-- [x] ft_putnbr_fd // 수정 필요
+- [x] ft_putnbr_fd
 
 
 
