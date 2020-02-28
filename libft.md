@@ -44,7 +44,7 @@
 
 ## Bonus Part
 
-* [ ] ft_lstnew // 수정 필요.
+* [x] ft_lstnew
 * [x] ft_lstadd_front
 * [ ] ft_lstsize // 수정 필요
 * [ ] ft_lstlast // 수정 필요
