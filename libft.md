@@ -5,14 +5,14 @@
 - ft_memcpy
 - ft_memccpy
 - ft_memmove
-- ft_memchr // 수정 필요
+- ft_memchr
 - ft_memcmp
 - ft_strlen
 - ft_strlcpy
 - ft_strlcat
-- ft_strchr // 수정 필요
-- ft_strrchr // 수정 필요
-- ft_strnstr // 수정 필요
+- ft_strchr
+- ft_strrchr
+- ft_strnstr
 - ft_strncmp
 - ft_atoi
 - ft_isalpha
