@@ -46,9 +46,9 @@
 
 * ft_lstnew
 * ft_lstadd_front
-* ft_lstsize // 수정 필요
-* ft_lstlast // 수정 필요
-* ft_lstadd_back // 수정 필요
+* ft_lstsize
+* ft_lstlast
+* ft_lstadd_back
 * ft_lstdelone
 * ft_lstclear
 * ft_lstiter
