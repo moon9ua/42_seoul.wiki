@@ -1,6 +1,6 @@
 # miniRT
 
-#### My first RayTracer with miniLibX
+### My first RayTracer with miniLibX
 
 이 프로젝트는 레이트레이싱을 소개한다. 일단 완성되면 당신은 간단한 컴퓨터-생성-이미지를 만들 수 있을 것이고, 다시는 수학 공식을 구현하는 것을 두려워하지 않을 것이다.
 
