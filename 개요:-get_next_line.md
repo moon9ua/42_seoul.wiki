@@ -32,7 +32,7 @@
 * [x] 플래그 -D BUFFER_SIZE=xx 로 컴파일해야 한다. 이는 get_next_line에서 읽기 호출의 버퍼 사이즈에 사용될 것이다. 이 값은 평가자와 moulinette에 의해 수정된다.
 * [x] 컴파일은 다음과 같이 수행: gcc -Wall -Wextra -Werror -D BUFFER_SIZE=32 get_next_line.c get_next_line_utils.c
 * [x] read 함수는 파일이나 표준 입력을 읽기 위해 BUFFER_SIZE를 이용해야 한다.
-* 헤더 파일 get_next_lint.h에는 get_next_line의 프로토타입이 있어야 한다.<br>(In the header file get_next_line.h you must have at least the prototype of the function get_next_line.)
+* [x] 헤더 파일 get_next_lint.h에는 최소 get_next_line의 프로토타입은 있어야 한다.<br>
 * [x] :loudspeaker:  함수가 BUFFER_SIZE = 9999 일때도 작동하는가? BUFFER_SIZE = 1 일때도 작동하는가? 10000000일때도? 왜인지 아는가?
 * [x] :loudspeaker: 함수가 호출될 때 가능한 적은 횟수로 읽어야 한다. 만약 새로운 line을 만나면, 현재 라인을 return해야 한다. 전체 파일을 읽지 말고, 각 행을 처리해라.<br>
 * [ ] :loudspeaker: 테스트 없이 프로젝트를 제출하지 마라. 파일에서, redirection에서, 표준 입력에서 읽어보아라. 표준 출력에 새 line을 보내면 어떻게 되는가? ctrl-d를 보내면 어떻게 되는가?
