@@ -4,11 +4,11 @@
 
 이 프로젝트는 레이트레이싱을 소개한다. 일단 완성되면 당신은 간단한 컴퓨터-생성-이미지를 만들 수 있을 것이고, 다시는 수학 공식을 구현하는 것을 두려워하지 않을 것이다.
 
-## Chapter 1. Introduction
+## Chapter 1. 서론
 
 3차원 컴퓨터-생성-이미지를 렌더링할 때 두 가지 접근 방법이 있다. "Rasterization"는 효율성 때문에 주로 그래픽 엔진에서 사용된다. 그리고 "Ray Tracing"이 있다.<br>"Ray Tracing" 방법은 1968년에 처음으로 개발되어 지금까지 개선되었다. 이 방법은 오늘날까지도 "Rasterization" 방법보다 계산 비용이 비싸다. 이 때문에 "Ray Tracing"은 실시간 사용케이스에서는 잘 적용되지 않지만, 훨씬 더 높은 수준의 시각적 리얼리즘을 만들어준다.<br>이러한 고품질의 그래픽을 제작하기 위해선, 우선 당신은 기초를 마스터해야 한다. miniRT는 당신의 첫 ray tracer로 C에서 코딩되었으며, normed and humble but functionnal하다.<br>miniRT의 주 목적은 당신이 수학자가 되지 않고도 어떠한 수학이나 물리학 공식도 실행할 수 있다는 것을 증명하는 것이다. 우리는 아주 기본적인 ray tracing 기능만 구현할 것이니 침착하고 당황하지 마라! 이 프로젝트가 끝나면 당신은 학교에서 보내는 시간을 정당화하기 위해 멋진 사진을 보여줄 수 있을 것이다...
 
-## Chapter 2. Common Instructions
+## Chapter 2. 일반 지침
 
 - norm 규정을 지켜라. bonus 함수 또한 마찬가지.
 - 함수가 정의되지 않은 행동을 하거나 예기치 않게 중단(segmentation fault, bus error, double free, etc)되어서는 안된다.
