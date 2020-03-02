@@ -28,7 +28,7 @@
 
 * [x] 루프에서 get_next_line 함수를 사용하면, 파일 디스크립터의 텍스트를 EOF 전까지 한 줄씩 읽을 것이다.
 * [ ] 함수가 잘 작동하는지 확인: 파일을 읽을 때, 표준 입력을 읽을 때.
-* [ ] libft는 이 프로젝트에서 허용되지 않는다. 대신 get_next_line_utils.c 파일을 추가해야 한다. 이 파일은 get_next_line을 위해 필요한 함수들을 포함한다.
+* [x] libft는 이 프로젝트에서 허용되지 않는다. 대신 get_next_line_utils.c 파일을 추가해야 한다. 이 파일은 get_next_line을 위해 필요한 함수들을 포함한다.
 * [x] 플래그 -D BUFFER_SIZE=xx 로 컴파일해야 한다. 이는 get_next_line에서 읽기 호출의 버퍼 사이즈에 사용될 것이다. 이 값은 평가자와 moulinette에 의해 수정된다.
 * [x] 컴파일은 다음과 같이 수행: gcc -Wall -Wextra -Werror -D BUFFER_SIZE=32 get_next_line.c get_next_line_utils.c
 * [x] read 함수는 파일이나 표준 입력을 읽기 위해 BUFFER_SIZE를 이용해야 한다.
@@ -38,7 +38,7 @@
 * [ ] :loudspeaker: 테스트 없이 프로젝트를 제출하지 마라. 파일에서, redirection에서, 표준 입력에서 읽어보아라. 표준 출력에 새 line을 보내면 어떻게 되는가? ctrl-d를 보내면 어떻게 되는가?
 * [ ] 다음 경우에 정의되지 않은 행동 하는 것을 주의: (두 번의 호출 사이에) 같은 파일 디스크립터가 첫 번째 fd에 도달하기 전에 다른 파일로 전환될 경우.<br> (We consider that get_next_line has an undefined behavior if, between two calls, the same file descriptor switches to a different file before EOF has been reached on the first fd.)
 * [x] lseek 함수는 허용되지 않는다. 파일 읽기는 단 한번에 수행되어야 한다.
-* [ ] 다음 경우에 정의되지 않은 행동 하는 것을 주의: binary 파일을 읽을 경우. <br>그러나 당신이 원한다면, 당신은 이 행동을 coherent하게 만들 수 있다.<br>(Finally we consider that get_next_line has an undefined behavior when reading from a binary file. However, if you wish, you can make this behavior coherent.)
+* [ ] 다음 경우에 정의되지 않은 행동 하는 것을 주의: binary 파일을 읽을 경우. 그러나 당신이 원한다면, 당신은 이 행동을 coherent하게 만들 수 있다.<br>(Finally we consider that get_next_line has an undefined behavior when reading from a binary file. However, if you wish, you can make this behavior coherent.)
 * [x] 전역 변수는 금지.
 * [x] :mega: static 변수에 대해 알고 싶으면 [[참고]](https://en.wikipedia.org/wiki/Static_variable)
 
@@ -46,5 +46,6 @@
 
 이 프로젝트는 간단하므로 보너스를 받을 여지가 거의 없지만, 나는 네가 상상력이 풍부할 것이라 확신한다. 만약 당신이 필수 파트를 완벽히 수행했다면, 이 보너스 파트를 시도해라. 반복한다, 필수 파트가 완벽하지 않으면 보너스는 소용 없다. 보너스를 위해 3개의 _bonus 파일을 추가해라. 
 
-* 단 하나의 static 변수로 get_next_line을 성공시켜라.
-* 여러 파일 디스크립터를 관리할 수 있도록 해라. 예를 들어, 파일 디스크립터 3, 4, 5가 읽기 가능하다면, get_next_line을 3에 한번, 4에 한번, 다시 3에 한번, 5에 한번 등등 호출할 수 있다. 각각의 파일 디스크립터에 대한 읽기를 잃지 않고 말이다. <br>
+* [ ] 단 하나의 static 변수로 get_next_line을 성공시켜라.
+
+* [ ] 여러 파일 디스크립터를 관리할 수 있도록 해라. 예를 들어, 파일 디스크립터 3, 4, 5가 읽기 가능하다면, get_next_line을 3에 한번, 4에 한번, 다시 3에 한번, 5에 한번 등등 호출할 수 있다. 각각의 파일 디스크립터에 대한 읽기를 잃지 않고 말이다. <br>
