@@ -1,4 +1,5 @@
 # get_next_line
+
 ## Chapter 1. 목표
 
 유용한 함수를 배울 수 있다. 정적(static) 변수에 대해 배울 수 있다.
@@ -10,7 +11,7 @@
 * 힙의 메모리는 꼭 적절히 free되어야 한다. leak은 허용되지 않는다.
 * makefile을 요구할 경우, makefile은 -Wall -Wextra -Werror 플래그로 쓰여야 하며 $(NAME), all, clean, fclean, re 규칙을 포함해야 한다.
 * bonus 함수를 추가한 경우, makefile에 bonus 룰을 추가해야 한다. 여기엔 메인 파트에서 금지되었었던 다양한 헤더와 라이브러리가 추가될 것이다. bonus 파일들은 _bonus.{c/h}로 만들어져야 한다. 메인 파트와 bonus 파트는 분리되어 평가될 것이다.
-* libft 사용이 허락된 경우, source들과 makefile을 libft 폴더 안에 복사해라.<br>(If your project allows you to use your libft, you must copy its sources and its associated Makefile in a libft folder with its associated Makefile. Your project’s Makefile must compile the library by using its Makefile, then compile the project.)
+* libft 사용이 허락된 경우, source들과 makefile을 libft 폴더 안에 복사해라.<br>
 * 평가는 하지 않겠지만 테스트 프로그램을 만들 것을 권장한다. 
 * git 저장소의 작업물만 평가된다.
 
