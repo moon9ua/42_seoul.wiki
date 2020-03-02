@@ -27,7 +27,7 @@
 | 설명          | Write a function which returns a line read from a file descriptor, without the newline. |
 
 * [x] 루프에서 get_next_line 함수를 사용하면, 파일 디스크립터의 텍스트를 EOF 전까지 한 줄씩 읽을 것이다.
-* [ ] 함수가 잘 작동하는지 확인: 파일을 읽을 때, 표준 입력을 읽을 때.
+* [x] 함수가 잘 작동하는지 확인: 파일을 읽을 때, 표준 입력을 읽을 때.
 * [x] libft는 이 프로젝트에서 허용되지 않는다. 대신 get_next_line_utils.c 파일을 추가해야 한다. 이 파일은 get_next_line을 위해 필요한 함수들을 포함한다.
 * [x] 플래그 -D BUFFER_SIZE=xx 로 컴파일해야 한다. 이는 get_next_line에서 읽기 호출의 버퍼 사이즈에 사용될 것이다. 이 값은 평가자와 moulinette에 의해 수정된다.
 * [x] 컴파일은 다음과 같이 수행: gcc -Wall -Wextra -Werror -D BUFFER_SIZE=32 get_next_line.c get_next_line_utils.c
