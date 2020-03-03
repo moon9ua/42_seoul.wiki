@@ -38,7 +38,7 @@
 * [ ] :loudspeaker: 테스트 없이 프로젝트를 제출하지 마라. 파일에서, redirection에서, 표준 입력에서 읽어보아라. 표준 출력에 새 line을 보내면 어떻게 되는가? ctrl-d를 보내면 어떻게 되는가?
 * [ ] 다음 경우에 정의되지 않은 행동 하는 것을 주의: (두 번의 호출 사이에) 같은 파일 디스크립터가 첫 번째 fd에 도달하기 전에 다른 파일로 전환될 경우.<br> (We consider that get_next_line has an undefined behavior if, between two calls, the same file descriptor switches to a different file before EOF has been reached on the first fd.)
 * [x] lseek 함수는 허용되지 않는다. 파일 읽기는 단 한번에 수행되어야 한다.
-* [ ] 다음 경우에 정의되지 않은 행동 하는 것을 주의: binary 파일을 읽을 경우. 그러나 당신이 원한다면, 당신은 이 행동을 coherent하게 만들 수 있다.<br>(Finally we consider that get_next_line has an undefined behavior when reading from a binary file. However, if you wish, you can make this behavior coherent.)
+* [x] 다음 경우에 정의되지 않은 행동 하는 것을 주의: binary 파일을 읽을 경우. 그러나 당신이 원한다면, 당신은 이 행동을 coherent하게 만들 수 있다.<br>(Finally we consider that get_next_line has an undefined behavior when reading from a binary file. However, if you wish, you can make this behavior coherent.)
 * [x] 전역 변수는 금지.
 * [x] :mega: static 변수에 대해 알고 싶으면 [[참고]](https://en.wikipedia.org/wiki/Static_variable)
 
