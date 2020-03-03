@@ -27,7 +27,7 @@ printf 함수의 다기능성은 우리에게 프로그래밍의 좋은 연습�
 | Libft authorized | yes                                                          |
 | Description      | Write a library that contains ft_printf, a funcion that will mimic the real printf |
 
-* ft_printf의 프로토타입은 int ft_printf(const char *, ...); 여야 한다.
+* ft_printf의 프로토타입은 `int ft_printf(const char *, ...);` 여야 한다.
 * libc의 printf 함수를 구현해야한다.
 * 실제 printf처럼 버퍼를 관리해서는 안된다.
 * 다음 변환을 관리한다: cspdiuxX%
