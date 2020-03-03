@@ -2,11 +2,11 @@
 
 이 프로젝트는 꽤 명확하다. printf를 구현하는 것이다.<br>(Summary: This project is pretty straight forward. You will recode printf. Hopefully you will be able to reuse it in future project without the fear of being flagged as a cheater. You will mainly learn how to use variadic arguments.)
 
-## Chapter 1. Introduction
+## Chapter 1. 서론
 
 printf 함수의 다기능성은 우리에게 프로그래밍의 좋은 연습거리이다. 이 프로젝트는 꽤 어렵다. C의 다양한 기능들을 발견할 수 있을 것이다. ft_printf를 성공할 열쇠는 체계적이고 확장성 있는 코드이다.
 
-## Chapter 2. Common Instruction
+## Chapter 2. 일반 지침
 
 * norm 규정을 지켜라. bonus 함수 또한 마찬가지.
 * 함수가 정의되지 않은 행동을 하거나 예기치 않게 중단(segmentation fault, bus error, double free, etc)되어서는 안된다.
@@ -28,11 +28,11 @@ printf 함수의 다기능성은 우리에게 프로그래밍의 좋은 연습�
 | Description      | Write a library that contains ft_printf, a funcion that will mimic the real printf |
 
 * [x] ft_printf의 프로토타입은 `int ft_printf(const char *, ...);` 여야 한다.
-* [ ] libc의 printf 함수를 구현해야한다.
+* [x] libc의 printf 함수를 구현해야한다.
 * [ ] 실제 printf처럼 버퍼를 관리해서는 안된다.
 * [ ] 다음 변환을 관리한다: cspdiuxX%
 * [ ] 다음 플래그의 모든 조합을 관리한다: '-0.'과 모든 변환의 최소 필드 폭.<br>(’-0.\*’ and minimum field width with all conversions.)
-* [ ] 실제 printf와 비교될 것이다.
+* [x] 실제 printf와 비교될 것이다.
 * [x] :loudspeaker: man 3 printf / man 3 stdarg
 
 ## Chapter 4. Bonus part
