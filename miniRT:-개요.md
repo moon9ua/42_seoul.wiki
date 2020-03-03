@@ -1,4 +1,4 @@
-# miniRT
+# miniRT: 개요
 
 ### My first RayTracer with miniLibX
 
