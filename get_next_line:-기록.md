@@ -167,10 +167,6 @@
 
   맞는지는 모르겠으나 일단 대충 돌아간다. ctrl+d 를 만났을 때도 음... 그때는 그냥 중단되긴 하는데 뭐가 맞는지를 모르겠다.
 
-* 내 환경(우분투?)에서는 sh를 그냥 실행시키면 \n같은 문자가 제대로 작동하지 않는다. 따라서 `shopt -s xpg_echo`을 해준 뒤, `. mysh.sh`와 같은 형태로 실행시켜야 하는 듯 하다. [[참고]](https://superuser.com/questions/256465/echo-newline-character-not-working-in-bash)
-
-* **.gitignore**은 repository 내의 루트 디렉토리에서만 유효한 듯 하다. 따라서 폴더별 사용은 `get_next_line/디렉토리/`, `libft/파일명` 식으로 한다. [[참고]](https://nesoy.github.io/articles/2017-01/Git-Ignore)
-
 * 보너스 파트도 남았지만 시도할 마음은 아직...
 
 ## 20.03.03
