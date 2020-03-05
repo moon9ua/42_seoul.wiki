@@ -171,10 +171,7 @@
 
 * **.gitignore**은 repository 내의 루트 디렉토리에서만 유효한 듯 하다. 따라서 폴더별 사용은 `get_next_line/디렉토리/`, `libft/파일명` 식으로 한다. [[참고]](https://nesoy.github.io/articles/2017-01/Git-Ignore)
 
-* 남은 과제는 다음과 같다.
-
-  * [ ] 테스트 없이 프로젝트를 제출하지 마라. 파일에서, redirection에서, 표준 입력에서 읽어보아라. 표준 출력에 새 line을 보내면 어떻게 되는가? ctrl-d를 보내면 어떻게 되는가? (Don’t turn in your project without testing. There are many tests to run, cover your bases. Try to read from a file, from a redirection, from standard input. How does your program behave when you send a newline to the standard output? And CTRL-D?) **- 표준 출력에서 새 line을 보낸다는게 무슨 말인지 모르겠다. 그리고 ctrl-d를 보냈을 때의 올바른 작동이 무엇인지 모르겠음**
-  * [ ] 보너스 파트도 남았지만 시도할 마음은 아직...
+* 보너스 파트도 남았지만 시도할 마음은 아직...
 
 ## 20.03.03
 
@@ -188,4 +185,9 @@
 
 * [ ] 다음 경우에 정의되지 않은 행동 하는 것을 주의: (두 번의 호출 사이에) 같은 파일 디스크립터가 첫 번째 EOF에 도달하기 전에 다른 파일로 전환될 경우.
 
-  > 현재 메모리 누수가 발생한다. 고치는 중...
+  > segmantation fault는 안뜨는데, 메모리 누수가 발생. 고치는 중...
+
+* Use-After-Free 문제
+
+  > [[예제를 통해 알아보는 Use-After-Free 발생 원인]](http://noplanlife.com/?p=639) [[해킹-Use After Free]](https://shayete.tistory.com/entry/7-Use-After-Free)
+
