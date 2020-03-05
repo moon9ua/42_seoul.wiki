@@ -12,10 +12,18 @@
 
   > 모든 하위 디렉토리를 무시하고 싶으면, `get_next_line/*/`와 같이 한다. 그러나 libft를 제외한 모든 하위 디렉토리를 무시하는 법을 모르겠다. 알게 된다면, `*/*/`를 이용해서 한번에 해줄 수 있을 것 같은데...
 
-* **.out과 .exe**
+  > [[참고]](https://dololak.tistory.com/306) 내가 원했던 것은 다음과 같이 실행할 수 있다.
+  >
+  > ```
+  > # libft를 제외한 하위 디렉토리 무시
+  > /*/*/
+  > !/*/libft/
+  > ```
+
+- **.out과 .exe**
 
   > [[위키백과-a.out]](https://ko.wikipedia.org/wiki/A.out)<br>[[리눅스에서 exe를 만들순 없을까요?]](https://www.hackerschool.org/HS_Boards/zboard.php?id=QNA_linux&page=1&sn1=on&divpage=1&sn=on&ss=off&sc=off&keyword=aaa2f2&select_arrange=hit&desc=desc&no=2992)<br>[[stackoverrun-윈도우에서 a.out 대신 a.exe가 나타나는 이유]](https://stackoverrun.com/ko/q/12978372) <br>[[왜 gcc는 기본이 a.out인가]](https://www.codentalks.com/t/topic/2412)<br>
 
-* **버퍼 오버플로우**
+- **버퍼 오버플로우**
 
   > [[버퍼 오버플로우-왕기초편]](https://www.hackerschool.org/Sub_Html/HS_University/BOF/essential/PDF_Files/14.pdf)<br>
