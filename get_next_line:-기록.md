@@ -210,13 +210,13 @@
 
 * GNL_lover은 통과하는데, 그 외에 gnlkiller나 42TESTERS-GNL에서는 통과못함.
 
-* gnlkiller
+  >  gnlkiller
+  >
+  > > 원래 코드로 검사하면, Segmemtation fault가 뜸. 원인은 double-free라고 뜸.  `free(buf);` 후에 `buf = 0;`을 추가하면 Seg fault는 안뜨는데, KO가 뜨게됨.
 
-  > 원래 코드로 검사하면, Segmemtation fault가 뜸. 원인은 double-free라고 뜸.  `free(buf);` 후에 `buf = 0;`을 추가하면 Seg fault는 안뜨는데, KO가 뜨게됨.
-
-* 42TESTERS-GNL
-
-  > 원래 코드로 검사하면, Seg fault가 뜸. 원인은 Use-After-Free라고 뜸. [[예제를 통해 알아보는 Use-After-Free 발생 원인]](http://noplanlife.com/?p=639) [[해킹-Use After Free]](https://shayete.tistory.com/entry/7-Use-After-Free) 마찬가지로 `buf = 0;`을 추가하면 Seg fault는 안뜨는데, KO가 뜸.
+  >  42TESTERS-GNL
+  >
+  > > 원래 코드로 검사하면, Seg fault가 뜸. 원인은 Use-After-Free라고 뜸. [[예제를 통해 알아보는 Use-After-Free 발생 원인]](http://noplanlife.com/?p=639) [[해킹-Use After Free]](https://shayete.tistory.com/entry/7-Use-After-Free) 마찬가지로 `buf = 0;`을 추가하면 Seg fault는 안뜨는데, KO가 뜸.
 
 * 원인은 read 반환값이 -1일 때의 예외 처리를 안해줘서였다. 따라서 gnl 함수의 리턴값을 `return(read_len);`로 수정해주었다.
 
