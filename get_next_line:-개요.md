@@ -35,8 +35,8 @@
 * [x] 헤더 파일 get_next_lint.h에는 최소 get_next_line의 프로토타입은 있어야 한다.<br>
 * [x] :loudspeaker:  함수가 BUFFER_SIZE = 9999 일때도 작동하는가? BUFFER_SIZE = 1 일때도 작동하는가? 10000000일때도? 왜인지 아는가?
 * [x] :loudspeaker: 함수가 호출될 때 가능한 적은 횟수로 읽어야 한다. 만약 새로운 line을 만나면, 현재 라인을 return해야 한다. 전체 파일을 읽지 말고, 각 행을 처리해라.<br>
-* [ ] :loudspeaker: 테스트 없이 프로젝트를 제출하지 마라. 파일에서, redirection에서, 표준 입력에서 읽어보아라. 표준 출력에 새 line을 보내면 어떻게 되는가? ctrl-d를 보내면 어떻게 되는가?
-* [ ] 다음 경우에 정의되지 않은 행동 하는 것을 주의: (두 번의 호출 사이에) 같은 파일 디스크립터가 첫 번째 fd에 도달하기 전에 다른 파일로 전환될 경우.<br> (We consider that get_next_line has an undefined behavior if, between two calls, the same file descriptor switches to a different file before EOF has been reached on the first fd.)
+* [x] :loudspeaker: 테스트 없이 프로젝트를 제출하지 마라. 파일에서, redirection에서, 표준 입력에서 읽어보아라. 표준 출력에 새 line을 보낼 때, 프로그램이 어떻게 작동하는가? ctrl-d를 보내면 어떻게 되는가?
+* [x] 다음 경우에 정의되지 않은 행동 하는 것을 주의: (두 번의 호출 사이에) 같은 파일 디스크립터가 첫 번째 fd에 도달하기 전에 다른 파일로 전환될 경우.<br>
 * [x] lseek 함수는 허용되지 않는다. 파일 읽기는 단 한번에 수행되어야 한다.
 * [x] 다음 경우에 정의되지 않은 행동 하는 것을 주의: binary 파일을 읽을 경우. 그러나 당신이 원한다면, 당신은 이 행동을 coherent하게 만들 수 있다.<br>(Finally we consider that get_next_line has an undefined behavior when reading from a binary file. However, if you wish, you can make this behavior coherent.)
 * [x] 전역 변수는 금지.
