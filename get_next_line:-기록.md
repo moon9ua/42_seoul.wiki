@@ -177,17 +177,68 @@
 
 * [x] 다음 경우에 정의되지 않은 행동 하는 것을 주의: binary 파일을 읽을 경우. 그러나 당신이 원한다면, 당신은 이 행동을 coherent하게 만들 수 있다.
 
-  >  binary file 테스트는 `./a.out < /dev/random`로. 나는 애초에 '\0' 문자를 신경쓰지 않고(memory 단위로?) 함수를 구현하였기에, binary file에서도 segmantation faulf가 뜨지 않고 일관되게 동작하였다. 
+  >  binary file 테스트는 `./a.out < /dev/random`로.<br>나는 애초에 '\0' 문자를 신경쓰지 않고(memory 단위로?) 함수를 구현하였기에, binary file에서도 segmantation faulf가 뜨지 않고 일관되게 동작하였다.
 
 * **binary 파일이 무엇인지, /dev/random, 스트링단위와 메모리단위의 차이점, '\0'는 언제 생성되는지** 등에 대해 개념정리 필요.
 
 ## 20.03.05
 
-* [ ] 다음 경우에 정의되지 않은 행동 하는 것을 주의: (두 번의 호출 사이에) 같은 파일 디스크립터가 첫 번째 EOF에 도달하기 전에 다른 파일로 전환될 경우.
+* [x] 다음 경우에 정의되지 않은 행동 하는 것을 주의: (두 번의 호출 사이에) 같은 파일 디스크립터가 첫 번째 EOF에 도달하기 전에 다른 파일로 전환될 경우.
 
-  > segmantation fault는 안뜨는데, 메모리 누수가 발생. 고치는 중...
+  > 무슨 말인지 이해를 못했었는데, 다음과 같이 테스트하면 될 것 같다.
+  >
+  > ```c
+  > int main(void)
+  > {
+  > 	char *line = 0;
+  > 	int ret;
+  > 	int fd1;
+  > 	int fd2;
+  > 	fd1 = open("files/alphabet", O_RDONLY);
+  > 	ret = get_next_line(fd1, &line);
+  > 	printf("%s\n", line);
+  > 	free(line);
+  > 	ret = get_next_line(fd1, &line);
+  > 	printf("%s\n", line);
+  > 	free(line);
+  > 
+  > 	fd2 = open("files/empty_lines", O_RDONLY);
+  > 	ret = get_next_line(fd2, &line);
+  > 	printf("%s\n", line);
+  > 	free(line);
+  > 
+  > 	fd1 = open("files/alphabet", O_RDONLY);
+  > 	ret = get_next_line(fd1, &line);
+  > 	printf("%s\n", line); // 보너스를 안해서, "AAA..."가 출력됨.
+  > 	free(line);
+  > }
+  > ```
 
-* Use-After-Free 문제
+* GNL_lover은 통과하는데, 그 외에 gnlkiller나 42TESTERS-GNL에서는 통과못함.
 
-  > [[예제를 통해 알아보는 Use-After-Free 발생 원인]](http://noplanlife.com/?p=639) [[해킹-Use After Free]](https://shayete.tistory.com/entry/7-Use-After-Free)
+* gnlkiller
 
+  > 원래 코드로 검사하면, Segmemtation fault가 뜸. 원인은 double-free라고 뜸.  `free(buf);` 후에 `buf = 0;`을 추가하면 Seg fault는 안뜨는데, KO가 뜨게됨.
+
+* 42TESTERS-GNL
+
+  > 원래 코드로 검사하면, Seg fault가 뜸. 원인은 Use-After-Free라고 뜸. [[예제를 통해 알아보는 Use-After-Free 발생 원인]](http://noplanlife.com/?p=639) [[해킹-Use After Free]](https://shayete.tistory.com/entry/7-Use-After-Free) 마찬가지로 `buf = 0;`을 추가하면 Seg fault는 안뜨는데, KO가 뜸.
+
+* 원인은 read 반환값이 -1일 때의 예외 처리를 안해줘서였다. 따라서 gnl 함수의 리턴값을 `return(read_len);`로 수정해주었다.
+
+  > 원래 나는 fd < 0인 경우만 오류처리를 해주었었다. 따라서 다음과 같은 경우가 문제가 되었다. 예를 들어 fd = 180으로 테스트를 하면(42TESTERS-GNL이 이렇게 했다) fd < 0이 아니라 나는 gnl이 0을 리턴하였다. 하지만 fd = 180일 때, read를 실패하면 read 함수는 -1을 반환한다. 이 때 gnl은 -1을 리턴해야 하는 것이다. 따라서 이 예외처리를 추가하였다.
+
+* 참조에 의한 호출
+
+  > 줄 수를 줄이기 위해, `free(buf); buf = 0;`을 다른 함수로 빼주었다. 함수는 다음과 같다.
+  >
+  > ```c
+  > void free_and_null(char **buf)
+  > {
+  > 	free(*buf);
+  > 	*buf = 0;
+  > 	return ;
+  > }
+  > ```
+  >
+  > 이 때, buf를 일중포인터로 받아오니까 잘 실행이 안되었다. 완벽한 개념은 익히지 못했지만, 어쨌거나 이중포인터로 받아와서 성공하였다. 함수 사용은 `free_and_null(&buf);`로 한다.
