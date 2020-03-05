@@ -192,24 +192,18 @@
   > {
   > 	char *line = 0;
   > 	int ret;
-  > 	int fd1;
-  > 	int fd2;
-  > 	fd1 = open("files/alphabet", O_RDONLY);
-  > 	ret = get_next_line(fd1, &line);
+  > 	int fd;
+  > 	fd = open("files/alphabet", O_RDONLY);
+  > 	ret = get_next_line(fd, &line);
   > 	printf("%s\n", line);
   > 	free(line);
-  > 	ret = get_next_line(fd1, &line);
-  > 	printf("%s\n", line);
-  > 	free(line);
-  > 
-  > 	fd2 = open("files/empty_lines", O_RDONLY);
-  > 	ret = get_next_line(fd2, &line);
+  > 	ret = get_next_line(fd, &line);
   > 	printf("%s\n", line);
   > 	free(line);
   > 
-  > 	fd1 = open("files/alphabet", O_RDONLY);
-  > 	ret = get_next_line(fd1, &line);
-  > 	printf("%s\n", line); // 보너스를 안해서, "AAA..."가 출력됨.
+  > 	fd = open("files/empty_lines", O_RDONLY);
+  > 	ret = get_next_line(fd, &line);
+  > 	printf("%s\n", line);
   > 	free(line);
   > }
   > ```
@@ -242,3 +236,34 @@
   > ```
   >
   > 이 때, buf를 일중포인터로 받아오니까 잘 실행이 안되었다. 완벽한 개념은 익히지 못했지만, 어쨌거나 이중포인터로 받아와서 성공하였다. 함수 사용은 `free_and_null(&buf);`로 한다.
+
+* 보너스가 이해가 안됐었는데, 이제 알 것 같다.
+
+  > ```c
+  > int main(void)
+  > {
+  > 	char *line = 0;
+  > 	int ret;
+  > 	int fd1;
+  > 	int fd2;
+  > 	fd1 = open("files/alphabet", O_RDONLY);
+  > 	ret = get_next_line(fd1, &line);
+  > 	printf("%s\n", line);
+  > 	free(line);
+  > 	ret = get_next_line(fd1, &line);
+  > 	printf("%s\n", line);
+  > 	free(line);
+  > 
+  > 	fd2 = open("files/empty_lines", O_RDONLY);
+  > 	ret = get_next_line(fd2, &line);
+  > 	printf("%s\n", line);
+  > 	free(line);
+  > 
+  > 	fd1 = open("files/alphabet", O_RDONLY);
+  > 	ret = get_next_line(fd1, &line);
+  > 	printf("%s\n", line); // 보너스 안해서, "AAA..." 출력됨.
+  > 	free(line);
+  > }
+  > ```
+  >
+  > 보너스에선 맨 아래가 "AAA..."가 아니라, "CCC..."로 나오게 하라는 내용같다.
