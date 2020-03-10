@@ -27,3 +27,11 @@
 - **버퍼 오버플로우**
 
   > [[버퍼 오버플로우-왕기초편]](https://www.hackerschool.org/Sub_Html/HS_University/BOF/essential/PDF_Files/14.pdf)<br>
+
+* **Makefile**
+
+  > [[Makefile 오류원인]](http://doc.kldp.org/KoreanDoc/html/GNU-Make/GNU-Make-8.html)
+
+* **github 충돌(conflict)**
+
+  > [[충돌때 할만한것들]](https://cerulean85.tistory.com/112)
