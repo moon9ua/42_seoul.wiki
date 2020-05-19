@@ -1,7 +1,4 @@
 # 42_seoul
 
-* [ ] libft
-* [ ] get_next_line
-* [ ] printf
-* [ ] netwhat
-* [ ] miniRT
+내가 보려고 만든 subject 해석.<br>
+오역이 많습니다!
